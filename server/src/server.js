@@ -1,7 +1,7 @@
 //Starting the server
 import "dotenv/config";
-import app from "./src/app.js";
-import connectDB from "./src/config/db.config.js";
+import app from "./app.js";
+import connectDB from "./config/db.config.js";
 
 const PORT = process.env.PORT || 5000;
 
